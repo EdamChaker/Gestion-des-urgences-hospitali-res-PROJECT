@@ -1,0 +1,12 @@
+# Format : id;nom;age;gravite;motif;ta;ts;tat
+# ta = 0 : initialise automatiquement a l'heure de lancement du programme
+# ts = 0 : patient encore en attente (place dans la file de sa gravite)
+105;Amine Ben Ali;64;1;Douleur thoracique aigue;0;0;0
+214;Sonia Trabelsi;32;1;Detresse respiratoire;0;0;0
+308;Youssef Gharbi;45;2;Fracture poignet droit;0;0;0
+419;Mariem Khelifi;19;2;Fievre elevee persistante;0;0;0
+527;Karim Mansouri;58;2;Vertiges et hypertension;0;0;0
+612;Nour Jaziri;25;3;Entorse cheville legere;0;0;0
+734;Hedi Bouazizi;41;3;Migraine moderee;0;0;0
+845;Ines Hammami;29;3;Plaie superficielle main;0;0;0
+910;Rami Sassi;71;3;Douleur lombaire;0;0;0
